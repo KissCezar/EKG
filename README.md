@@ -69,7 +69,7 @@ The data is sent to a computer and displayed as a live graph.
 
 ---
 
-## 7. Code
+## 7. Code - Arduino IDE
 
 const int ecgPin = A0;
 const int loPlus = 10;

@@ -69,7 +69,32 @@ The data is sent to a computer and displayed as a live graph.
 
 ---
 
-## 7. How It Works
+## 7. Code
+
+const int ecgPin = A0;
+const int loPlus = 10;
+const int loMinus = 11;
+
+void setup() {
+  Serial.begin(115200);
+  pinMode(loPlus, INPUT);
+  pinMode(loMinus, INPUT);
+}
+
+void loop() {
+
+  if (digitalRead(loPlus) == 1 || digitalRead(loMinus) == 1) {
+    Serial.println(0);   
+  } 
+  else {
+    int ecgValue = analogRead(ecgPin);
+    Serial.println(ecgValue);
+  }
+
+  delay(4);  
+}
+
+## 8. How It Works
 
 The electrodes detect very small electrical signals produced by the heart.
 
@@ -82,7 +107,7 @@ Arduino does not interpret medical data; it simply forwards the signal for visua
 
 ---
 
-## 8. Results
+## 9. Results
 
 We were able to obtain a stable real-time heartbeat waveform.
 
@@ -92,7 +117,7 @@ However, the signal is sensitive to movement and electrode placement.
 
 ---
 
-## 9. Challenges
+## 10. Challenges
 
 - High noise levels in the beginning  
 - Unstable signal due to electrode placement  
@@ -100,7 +125,7 @@ However, the signal is sensitive to movement and electrode placement.
 
 ---
 
-## 10. Solutions
+## 11. Solutions
 
 - Improved electrode contact with the skin  
 - Reduced external electrical noise  
@@ -108,7 +133,7 @@ However, the signal is sensitive to movement and electrode placement.
 
 ---
 
-## 11. What We Learned
+## 12. What We Learned
 
 - How biomedical signals work in practice  
 - How weak electrical signals can be measured  
@@ -117,7 +142,7 @@ However, the signal is sensitive to movement and electrode placement.
 
 ---
 
-## 12. Limitations
+## 13. Limitations
 
 This project is purely educational and not intended for medical use.
 
@@ -125,7 +150,7 @@ The signal is simplified and should not be used for diagnosis.
 
 ---
 
-## 13. Future Improvements
+## 14. Future Improvements
 
 - More advanced digital filtering techniques  
 - Wireless data transmission  
@@ -134,7 +159,7 @@ The signal is simplified and should not be used for diagnosis.
 
 ---
 
-## 14. Conclusion
+## 15. Conclusion
 
 This project helped us understand how biological signals can be captured and transformed into digital data using embedded systems.
 
@@ -142,11 +167,25 @@ It was one of the most interesting projects because it combines electronics with
 
 ---
 
-## 15. Authors
+## 16. Authors
 
 Aetherion Robotics Team  
 Student Engineering Project  
 
 ---
+## 17. Attachments
 
-## 16. Repository Structure
+<img width="1090" height="1454" alt="image" src="https://github.com/user-attachments/assets/bd9ecc7f-08cb-4abf-9621-f4b8d2b4c53d" />
+
+<img width="1090" height="1454" alt="image" src="https://github.com/user-attachments/assets/3c960f43-fc8e-48ff-aed9-f0be41c6316d" />
+
+<img width="1090" height="1454" alt="image" src="https://github.com/user-attachments/assets/d462943f-6fa0-477c-990a-af684c990a9a" />
+
+<img width="950" height="563" alt="image" src="https://github.com/user-attachments/assets/c4eab667-dd79-490a-95f7-31a3cf1943a4" />
+
+<img width="1090" height="501" alt="image" src="https://github.com/user-attachments/assets/c3c61f71-b989-4786-b3d0-4143a9e5a45f" />
+
+<img width="1600" height="1200" alt="4504c059-e4d2-4ccd-94ce-3695615046ac" src="https://github.com/user-attachments/assets/2dcf0df2-fc62-473b-8b9f-f6dd518630d9" />
+
+https://github.com/user-attachments/assets/48c9ec66-9361-460d-a106-31883b645488
+
